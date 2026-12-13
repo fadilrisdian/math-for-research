@@ -1,0 +1,17 @@
+[project]
+name = "math-for-research"
+version = "0.1.0"
+description = "From-scratch implementations of the math behind probabilistic ML and neural decoding"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+python_files = ["test_*.py"]
+addopts = "--import-mode=importlib"

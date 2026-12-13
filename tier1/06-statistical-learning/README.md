@@ -16,4 +16,14 @@ k-NN vs least squares on simulated data; bias–variance decomposition by simula
 
 Simulated bias² + variance + noise equals the test error; CV picks a k near the true optimum.
 
-Replace this file with the write-up from `TEMPLATE.md` once the section is done.
+## Checklist
+
+- [ ] Read: Overview of supervised learning
+- [ ] Read: Model assessment and selection
+- [ ] Notes written in my own words (Obsidian)
+- [ ] Implementation from scratch (`*.py`)
+- [ ] Test against NumPy/SciPy or an analytic result (`test_*.py`), passing
+- [ ] Write-up in this README (from `TEMPLATE.md`)
+- [ ] Status above set to done, root checklist ticked
+
+When done, put the write-up (from `TEMPLATE.md`) above this checklist and keep the checklist.

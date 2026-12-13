@@ -33,27 +33,73 @@ uv sync
 uv run pytest
 ```
 
-## Progress
+## Checklist
 
-### Tier 1
-| # | Topic | Source | Status |
-|---|-------|--------|--------|
-| 01 | Eigenvalues, eigenvectors, SVD | Strang | not started |
-| 02 | Conditional probability, Bayes, joint distributions, expectation | Blitzstein & Hwang | not started |
-| 03 | MLE, Bayesian inference, hypothesis testing | Wasserman | not started |
-| 04 | Unconstrained minimization | Boyd & Vandenberghe | not started |
-| 05 | Entropy, KL divergence, mutual information | Cover & Thomas | not started |
-| 06 | Supervised learning overview, model assessment | Hastie, Tibshirani & Friedman | not started |
-| 07 | Bayesian statistics, latent variable models, variational inference | Murphy | not started |
+A section is done when every box under it is ticked: read, notes, code, test, write-up.
 
-### Tier 2
-| # | Topic | Source | Status |
-|---|-------|--------|--------|
-| 08 | Energy-based models, diffusion, MCMC | Murphy (Advanced) | not started |
+### Tier 1 — shared foundation
 
-### Tier 3
-| # | Topic | Source | Status |
-|---|-------|--------|--------|
-| 09 | Sampling, filters, spectral analysis | Smith | not started |
-| 10 | Flows on the line, phase plane | Strogatz | not started |
-| 11 | Neural encoding and decoding | Dayan & Abbott | not started |
+- [ ] [01 Eigenvalues, eigenvectors, SVD](tier1/01-linear-algebra/) — Strang, Introduction to Linear Algebra
+  - [ ] Eigenvalues and eigenvectors
+  - [ ] Singular value decomposition
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [02 Conditional probability, Bayes, joint distributions, expectation](tier1/02-probability/) — Blitzstein & Hwang, Introduction to Probability
+  - [ ] Conditional probability and Bayes' theorem
+  - [ ] Joint distributions
+  - [ ] Expectation
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [03 MLE, Bayesian inference, hypothesis testing](tier1/03-statistics/) — Wasserman, All of Statistics
+  - [ ] Maximum likelihood estimation
+  - [ ] Bayesian inference
+  - [ ] Hypothesis testing
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [04 Unconstrained minimization](tier1/04-optimization/) — Boyd & Vandenberghe, Convex Optimization
+  - [ ] Unconstrained minimization: gradient descent and its convergence
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [05 Entropy, KL divergence, mutual information](tier1/05-information-theory/) — Cover & Thomas, Elements of Information Theory (ch. 2)
+  - [ ] Entropy, relative entropy and mutual information
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [06 Supervised learning overview, model assessment](tier1/06-statistical-learning/) — Hastie, Tibshirani & Friedman, Elements of Statistical Learning
+  - [ ] Overview of supervised learning
+  - [ ] Model assessment and selection
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [07 Bayesian statistics, latent variable models, variational inference](tier1/07-probabilistic-ml/) — Murphy, Probabilistic Machine Learning: An Introduction
+  - [ ] Bayesian statistics
+  - [ ] Latent variable models
+  - [ ] Variational inference
+  - [ ] Code + test
+  - [ ] Write-up
+
+### Tier 2 — probabilistic computing (Extropic)
+
+- [ ] [08 Energy-based models, diffusion, Monte Carlo](tier2/08-ebm-diffusion-mcmc/) — Murphy, Probabilistic Machine Learning: Advanced Topics
+  - [ ] Energy-based models
+  - [ ] Diffusion and score-based models
+  - [ ] Monte Carlo methods (MCMC, Langevin dynamics, HMC)
+  - [ ] Code + test
+  - [ ] Write-up
+
+### Tier 3 — neural decoding (Neuralink)
+
+- [ ] [09 Sampling, filters, spectral analysis](tier3/09-signal-processing/) — Smith, The Scientist and Engineer's Guide to DSP
+  - [ ] Sampling and aliasing
+  - [ ] Digital filters
+  - [ ] Spectral analysis (Fourier transform)
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [10 Flows on the line, phase plane](tier3/10-dynamical-systems/) — Strogatz, Nonlinear Dynamics and Chaos
+  - [ ] Flows on the line (ch. 2)
+  - [ ] Phase plane analysis
+  - [ ] Code + test
+  - [ ] Write-up
+- [ ] [11 Neural encoding and decoding](tier3/11-neural-decoding/) — Dayan & Abbott, Theoretical Neuroscience
+  - [ ] Neural encoding and decoding
+  - [ ] The decoding chapter (recovering a stimulus from spike trains)
+  - [ ] Code + test
+  - [ ] Write-up
